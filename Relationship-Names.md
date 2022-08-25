@@ -3,7 +3,7 @@
 S? V(a, b, St, H) A?
 ```
 
-## "Schwiegerfamilie" (S)
+## _Schwiegerfamilie_ (S)
 ```
 S = x--oo--x
 ```
