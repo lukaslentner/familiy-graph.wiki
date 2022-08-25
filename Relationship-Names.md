@@ -21,13 +21,13 @@ The path goes up via parent relationships to a pair of common ancestors, then it
 * `b = 0` : x-parent
   * Name: _{{a}}-Vater/Mutter_
 * `a = 0` : x-child
-  * Name: `b = 1` : `Sohn/Tochter`
-  * Name: `b > 1` : `{{b ohne "groß"}}-Enkel/Enkelin`
+  * Name: `b = 1` : _Sohn/Tochter_
+  * Name: `b > 1` : _{{b ohne "groß"}}-Enkel/Enkelin_
 * `a > b` : x-parent-sibling
-  * Name: `{{a-b}}-Onkel/Tante {{b}}. Grad`
-* `a = b`:
-  * `a = 1`: Bruder/Schwester
-  * `a > 1`: Cousin/Cousine {{b-1}}. Grad
+  * Name: _{{a-b}}-Onkel/Tante {{b}}. Grad_
+* `a = b`: x-sibling
+  * Name: `a = 1` : _Bruder/Schwester_
+  * Name: `a > 1` : _Cousin/Cousine `{{b-1}}`. Grad_
 * `a < b`: {{b-a}}-Neffe/Nichte {{a}}. Grad
 
 Some special modifiers:
