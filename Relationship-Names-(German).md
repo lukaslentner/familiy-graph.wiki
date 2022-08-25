@@ -9,7 +9,7 @@ S = x--oo--x
 ```
 At the beginning of the path we have a partnership.
 
-## "Verwandschaft" (V)
+## _Verwandschaft_ (V)
 ```
     +
     | \
@@ -27,7 +27,7 @@ The path goes up via parent relationships to a pair of common ancestors, then it
 
 **Some special modifiers:**
 
-### "Stieffamilie" (St)
+### _Stieffamilie_ (St)
 ```
      +--oo--x
      |
@@ -36,10 +36,10 @@ St = x
 ```
 Once, somewhere while travelling up we jump to a partner of a x-parent which is not ego's x-parent.
 
-### "Halbfamilie" (H)
+### _Halbfamilie_ (H)
 There is no pair of common ancestors, but only one.
 
-## "Angeheiratet" (A)
+## _Angeheiratet_ (A)
 ```
 A = x--oo--x
 ```
