@@ -1,29 +1,29 @@
 # Operationen
-`
+```
 S? St? V A?
-`
+```
 
 ## Schwiegerfamilie (S)
-`
+```
 S = x--oo--x
-`
+```
 
 ## Stieffamilie (St)
-`
+```
      +--oo--x
      |
      |
 St = x
-`
+```
 
 ## Verwandschaft (V)
-`
+```
     +
     | \
   a |  \ b
     |   x
 V = x
-`
+```
 * `b = 0`: {{a}}-Vater/Mutter
 * `a = 0`:
 ** `b = 1`: Sohn/Tochter
