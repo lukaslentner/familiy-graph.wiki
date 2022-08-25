@@ -19,17 +19,10 @@ V = x
 ```
 The path goes up via parent relationships to a pair of common ancestors, then it goes down via child relationship.
 * `b = 0` : **x-parent**
-  * Name: _`{{a}}`-Vater/Mutter_
 * `a = 0` : **x-child**
-  * Name: `b = 1` : _Sohn/Tochter_
-  * Name: `b > 1` : _`{{b ohne "groß"}}`-Enkel/Enkelin_
 * `a > b` : **x-parent-sibling**
-  * Name: _`{{a-b}}`-Onkel/Tante `{{b}}`. Grad_
 * `a = b`: **x-sibling**
-  * Name: `a = 1` : _Bruder/Schwester_
-  * Name: `a > 1` : _Cousin/Cousine `{{b-1}}`. Grad_
 * `a < b` : **x-sibling-child**
-  * Name: _`{{b-a}}`-Neffe/Nichte `{{a}}`. Grad_
 
 **Some special modifiers:**
 
@@ -51,10 +44,21 @@ A = x--oo--x
 ```
 At the end of the path we have a partnership.
 
+# Names
+Relationship          | V                                      | VA | SV | SVA
+--------------------- | -------------------------------------- | --- | --- | ---
+**x-parent**          | _`{{a}}`-Vater/Mutter_                 | _Stief-~_
+**x-child** `b = 1`   | _Sohn/Tochter_                         | _Schwieger-~_
+**x-child** `b > 1`   |  _`{{b ohne "groß"}}`-Enkel/Enkelin_   | _Schwieger-~_
+**x-parent-sibling**  | _`{{a-b}}`-Onkel/Tante `{{b}}`. Grad_  | _~ (angeheiratet)_
+**x-sibling** `a = 1` | _Bruder/Schwester_                     | _Schwager/Schwägerin_
+**x-sibling** `a > 1` | _Cousin/Cousine `{{b-1}}`. Grad_       | _~ (angeheiratet)_
+**x-sibling-child**   | _`{{b-a}}`-Neffe/Nichte `{{a}}`. Grad_ | _~ (angeheiratet)_
+
 # Generation Prefixes
-1. -
-2. Groß-
-3. Urgroß-
-4. Ur^{2}groß-
-5. Ur^{3}groß-
+1. 
+2. _Groß-_
+3. _Urgroß-_
+4. _Ur`^{2}`groß-_
+5. _Ur`^{3}`groß-_
 6. ...
