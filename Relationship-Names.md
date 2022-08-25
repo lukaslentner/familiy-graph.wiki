@@ -39,7 +39,7 @@ St = x
 ```
 Once, somewhere while travelling up we jump to a partner of an x-parent which is not ego's parent.
 
-## "Halbfamilie" (H)
+### "Halbfamilie" (H)
 There is no pair of common ancestors, but only one.
 
 ## "Angeheiratet" (A)
