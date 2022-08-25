@@ -84,7 +84,7 @@ At the end of the path we have a partnership.
 | **x-sibling-child**   | _~ (angeheiratet)_    | _Schwieger-~_         | _Schwieger-~ (angeheiratet)_   |
 
 ## T & H
-Some T relationships do not exist because they are not defined via a common ancestor.
+Some T relationships do not exist because they are not defined via a common ancestor different from x-ego.
 Some H relationships do not exist because they are not defined via an intermediate common ancestor.
 If they exist, the V name is prepended by _Stief-_ and/or _Halb_.
 
