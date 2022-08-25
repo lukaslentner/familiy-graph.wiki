@@ -24,8 +24,8 @@ The path goes up via parent relationships to a pair of common ancestors, then it
   * `b > 1`: {{b ohne "groß"}}-Enkel/Enkelin
 * `a > b`: {{a-b}}-Onkel/Tante {{b}}. Grad
 * `a = b`:
- * `a = 1`: Bruder/Schwester
- * `a > 1`: Cousin/Cousine {{b-1}}. Grad
+  * `a = 1`: Bruder/Schwester
+  * `a > 1`: Cousin/Cousine {{b-1}}. Grad
 * `a < b`: {{b-a}}-Neffe/Nichte {{a}}. Grad
 
 Some special modifiers:
