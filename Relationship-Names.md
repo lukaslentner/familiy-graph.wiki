@@ -18,19 +18,20 @@ At the beginning of the path we have a partnership.
 V = x
 ```
 The path goes up via parent relationships to a pair of common ancestors, then it goes down via child relationship.
-* `b = 0` : x-parent
-  * Name: _{{a}}-Vater/Mutter_
-* `a = 0` : x-child
+* `b = 0` : **x-parent**
+  * Name: _`{{a}}`-Vater/Mutter_
+* `a = 0` : **x-child**
   * Name: `b = 1` : _Sohn/Tochter_
-  * Name: `b > 1` : _{{b ohne "groß"}}-Enkel/Enkelin_
-* `a > b` : x-parent-sibling
-  * Name: _{{a-b}}-Onkel/Tante {{b}}. Grad_
-* `a = b`: x-sibling
+  * Name: `b > 1` : _`{{b ohne "groß"}}`-Enkel/Enkelin_
+* `a > b` : **x-parent-sibling**
+  * Name: _`{{a-b}}`-Onkel/Tante `{{b}}`. Grad_
+* `a = b`: **x-sibling**
   * Name: `a = 1` : _Bruder/Schwester_
   * Name: `a > 1` : _Cousin/Cousine `{{b-1}}`. Grad_
-* `a < b`: {{b-a}}-Neffe/Nichte {{a}}. Grad
+* `a < b` : **x-sibling-child**
+  * Name: _`{{b-a}}`-Neffe/Nichte `{{a}}`. Grad_
 
-Some special modifiers:
+**Some special modifiers:**
 
 ### "Stieffamilie" (St)
 ```
