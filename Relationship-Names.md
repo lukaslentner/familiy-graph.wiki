@@ -18,12 +18,13 @@ At the beginning of the path we have a partnership.
 V = x
 ```
 The path goes up via parent relationships to a pair of common ancestors, then it goes down via child relationship.
-* `b = 0` : a-parent
-  * Name: `{{a}}-Vater/Mutter`
-* `a = 0` : b-child
+* `b = 0` : x-parent
+  * Name: _{{a}}-Vater/Mutter_
+* `a = 0` : x-child
   * Name: `b = 1` : `Sohn/Tochter`
   * Name: `b > 1` : `{{b ohne "groß"}}-Enkel/Enkelin`
-* `a > b`: {{a-b}}-Onkel/Tante {{b}}. Grad
+* `a > b` : x-parent-sibling
+  * Name: `{{a-b}}-Onkel/Tante {{b}}. Grad`
 * `a = b`:
   * `a = 1`: Bruder/Schwester
   * `a > 1`: Cousin/Cousine {{b-1}}. Grad
@@ -38,7 +39,7 @@ Some special modifiers:
      |
 St = x
 ```
-Once, somewhere while travelling up we jump to a partner of an x-parent which is not ego's parent.
+Once, somewhere while travelling up we jump to a partner of a x-parent which is not ego's x-parent.
 
 ### "Halbfamilie" (H)
 There is no pair of common ancestors, but only one.
