@@ -1,15 +1,15 @@
-# Operationen
+# Operations
 ```
 S? V(a, b, St, H) A?
 ```
 
-## Schwiegerfamilie (S)
+## "Schwiegerfamilie" (S)
 ```
 S = x--oo--x
 ```
 At the beginning of the path we have a partnership.
 
-## Verwandschaft (V)
+## "Verwandschaft" (V)
 ```
     +
     | \
@@ -30,7 +30,7 @@ The path goes up via parent relationships to a pair of common ancestors, then it
 
 Some special modifiers:
 
-### Stieffamilie (St)
+### "Stieffamilie" (St)
 ```
      +--oo--x
      |
@@ -39,10 +39,10 @@ St = x
 ```
 Once, somewhere while travelling up we jump to a partner of an x-parent which is not ego's parent.
 
-## Halbfamilie (H)
+## "Halbfamilie" (H)
 There is no pair of common ancestors, but only one.
 
-## Angeheiratet (A)
+## "Angeheiratet" (A)
 ```
 A = x--oo--x
 ```
