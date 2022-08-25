@@ -20,8 +20,8 @@ V = x
 The path goes up via parent relationships to a pair of common ancestors, then it goes down via child relationship.
 * `b = 0` : **x-parent**
 * `a = 0` : **x-child**
-* `a > b` : **x-parent-sibling**
 * `a = b`: **x-sibling**
+* `a > b` : **x-parent-sibling**
 * `a < b` : **x-sibling-child**
 
 **Some special modifiers:**
@@ -50,9 +50,9 @@ Relationship          | V                                      | VA | SV | SVA
 **x-parent**          | _`{{a}}`-Vater/Mutter_                 | _Stief-~_
 **x-child** `b = 1`   | _Sohn/Tochter_                         | _Schwieger-~_
 **x-child** `b > 1`   |  _`{{b ohne "groß"}}`-Enkel/Enkelin_   | _Schwieger-~_
-**x-parent-sibling**  | _`{{a-b}}`-Onkel/Tante `{{b}}`. Grad_  | _~ (angeheiratet)_
 **x-sibling** `a = 1` | _Bruder/Schwester_                     | _Schwager/Schwägerin_
 **x-sibling** `a > 1` | _Cousin/Cousine `{{b-1}}`. Grad_       | _~ (angeheiratet)_
+**x-parent-sibling**  | _`{{a-b}}`-Onkel/Tante `{{b}}`. Grad_  | _~ (angeheiratet)_
 **x-sibling-child**   | _`{{b-a}}`-Neffe/Nichte `{{a}}`. Grad_ | _~ (angeheiratet)_
 
 # Generation Prefixes
