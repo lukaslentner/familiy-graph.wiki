@@ -55,25 +55,26 @@ At the end of the path we have a partnership.
 | Relationship          | V Singular                                          | V Plural              |
 | --------------------- | --------------------------------------------------- | --------------------- |
 | **x-ego**             | _Ego_                                               | -                     |
-| **x-parent**          | _`{{a-prefix}}`-Vater/-Mutter_                      | _Eltern_              |
+| **x-parent**          | _`{{a prefix}}`-Vater/-Mutter_                      | _Eltern_              |
 | **x-child** `b = 1`   | _Sohn/Tochter_                                      | _Kinder_              |
-| **x-child** `b > 1`   |  _`{{b-prefix without "groß"}}`-Enkel/-Enkelin_     | _Enkel_               |
+| **x-child** `b > 1`   |  _`{{b prefix without "groß"}}`-Enkel/-Enkelin_     | _Enkel_               |
 | **x-sibling** `a = 1` | _Bruder/Schwester_                                  | _Geschwister_         |
-| **x-sibling** `a > 1` | _Cousin/Cousine `{{b-1}}`. Grad_                    | _Cousin und Cousinen_ |
-| **x-parent-sibling**  | _`{{(a-b)-prefix}}`-Onkel/-Tante `{{b}}`. Grad_     | _Onkel und Tanten_    |
-| **x-sibling-child**   | _`{{(b-a)-prefix}}`-Neffe/-Nichte `{{a}}`. Grad_    | _Neffen und Nichten_  |
+| **x-sibling** `a > 1` | _Cousin/Cousine `{{a-1}}`. Grad_                    | _Cousin und Cousinen_ |
+| **x-parent-sibling**  | _`{{(a-b) prefix}}`-Onkel/-Tante `{{b}}`. Grad_     | _Onkel und Tanten_    |
+| **x-sibling-child**   | _`{{(b-a) prefix}}`-Neffe/-Nichte `{{a}}`. Grad_    | _Neffen und Nichten_  |
 
-Prefixes are:
+### Prefixes are:
 1. (nothing)
 2. _Groß-_
 3. _Urgroß-_
-4. _Ur²groß-_
-5. ...
+4. _Ururgroß-_
+5. _Ur³groß-_
+6. ...
 
 ## VA, SV, SVA
 | Relationship          | VA                    | SV                    | SVA                            |
 | --------------------- | --------------------- | --------------------- | ------------------------------ |
-| **x-ego**             | _Partner/Partnerin_   | - (not part of)       | - (makes no sense)             |
+| **x-ego**             | _Partner/Partnerin_   | - (not part of)       | -                              |
 | **x-parent**          | - (via T modifier)    | _Schwieger-~_         | - (via T modifier)             |
 | **x-child** `b = 1`   | _Schwieger-~_         | _Stief-~_             | _Stief-Schwieger-~_            |
 | **x-child** `b > 1`   | _Schwieger-~_         | _Stief-~_             | _Stief-Schwieger-~_            |
@@ -85,7 +86,7 @@ Prefixes are:
 ## T & H
 Some T relationships do not exist because they are not defined via a common ancestor.
 Some H relationships do not exist because they are not defined via an intermediate common ancestor.
-If they exist, the V name is prepended with _Stief-_ and/or _Halb_.
+If they exist, the V name is prepended by _Stief-_ and/or _Halb_.
 
 | Relationship          | T exists? | H exists? |
 | --------------------- | --------- | --------- |
