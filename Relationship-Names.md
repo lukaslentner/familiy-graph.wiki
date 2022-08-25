@@ -18,10 +18,11 @@ At the beginning of the path we have a partnership.
 V = x
 ```
 The path goes up via parent relationships to a pair of common ancestors, then it goes down via child relationship.
-* `b = 0`: {{a}}-Vater/Mutter
-* `a = 0`:
-  * `b = 1`: Sohn/Tochter
-  * `b > 1`: {{b ohne "groß"}}-Enkel/Enkelin
+* `b = 0` : a-parent
+  * Name: `{{a}}-Vater/Mutter`
+* `a = 0` : b-child
+  * Name: `b = 1` : `Sohn/Tochter`
+  * Name: `b > 1` : `{{b ohne "groß"}}-Enkel/Enkelin`
 * `a > b`: {{a-b}}-Onkel/Tante {{b}}. Grad
 * `a = b`:
   * `a = 1`: Bruder/Schwester
